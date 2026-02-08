@@ -1,0 +1,10 @@
+:root {
+    --ui-color-primary: #2563eb;
+    --ui-color-text: #111827;
+
+    --ui-space-xs: 4px;
+    --ui-space-sm: 8px;
+    --ui-space-md: 12px;
+
+    --ui-radius-sm: 6px;
+}

@@ -1,0 +1,6 @@
+.ui-button {
+    background: var(--ui-color-primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+}

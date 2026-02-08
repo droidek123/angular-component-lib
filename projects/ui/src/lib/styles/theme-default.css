@@ -1,0 +1,6 @@
+.ui-button {
+    background: var(--ui-color-primary);
+    color: white;
+    padding: var(--ui-space-md);
+    border-radius: var(--ui-radius-sm);
+}
